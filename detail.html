@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>医生详情</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="detail-page" class="page">
+            <div class="top-nav">
+                <div class="back-icon" onclick="window.location.href='index.html'">
+                    <img src="images/back.png" alt="返回" class="back-icon-img">
+                </div>
+                <div class="nav-title" id="nav-title">医生详情</div>
+            </div>
+            <div class="header">
+                <div class="header-content">
+                    <div class="avatar-wrap">
+                        <img id="detail-avatar" class="avatar-large" src="" alt="头像">
+                    </div>
+                    <div class="header-info">
+                        <div class="name-title">
+                            <span id="detail-name" class="name"></span>
+                        </div>
+                        <div id="detail-title-dept" class="title-dept"></div>
+                        <div id="detail-tags" class="tags"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="schedule-card">
+                <div class="schedule-header">
+                    <img src="images/预约挂号.png" class="icon-calendar-img" alt="排班">
+                    <div class="schedule-title">门诊排班与地点</div>
+                </div>
+                <div id="detail-schedule" class="schedule-list"></div>
+            </div>
+            <div class="section">
+                <div class="section-title">
+                    <img src="images/擅长.png" class="icon-section-img" alt="擅长">
+                    <span>擅长</span>
+                </div>
+                <div id="detail-specialty" class="section-content"></div>
+            </div>
+            <div class="section">
+                <div class="section-title">
+                    <img src="images/简介.png" class="icon-section-img" alt="简介">
+                    <span>简介</span>
+                </div>
+                <div id="detail-intro" class="section-content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const id = parseInt(urlParams.get('id'));
+            if(id) {
+                showDetail(id);
+            }
+        });
+    </script>
+</body>
+</html>
