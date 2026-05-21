@@ -14,7 +14,6 @@ body {
     max-width: 600px;
     margin: 0 auto;
     background-color: #fff;
-    min-height: 100vh;
 }
 .doctor-list {
     background-color: #fff;
@@ -235,4 +234,47 @@ body {
     color: #333;
     line-height: 1.6;
     text-align: justify;
+}
+
+.intro-tags {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 16px 16px 8px;
+    background-color: #fff;
+    gap: 10px;
+}
+.intro-tag {
+    background-color: #e6f0ff;
+    color: #0084ff;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 14px;
+}
+.intro-desc {
+    display: flex;
+    background-color: #f4f5fc;
+    padding: 12px 16px;
+    margin: 0 16px 16px;
+    border-radius: 8px;
+    align-items: flex-start;
+}
+.speaker-icon {
+    display: flex;
+    align-items: center;
+    margin-right: 8px;
+    margin-top: 2px;
+}
+.desc-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+#code-img {
+    width: 100%;
+    padding: 20px;
+}
+#code-img .code-large {
+    width: 100%;
+    border-radius: 10px;
 }
